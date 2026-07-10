@@ -1,0 +1,58 @@
+Crie uma nova versao do slide 1 para um carrossel do Instagram do perfil "Guia Cibernetico", com tema Dia Nacional da Ciencia e seguranca digital.
+
+Formato:
+- Imagem vertical 4:5, tamanho 1080x1350 px.
+- Estilo moderno, premium, tecnologico e limpo.
+- Fundo azul-marinho bem escuro, com elementos sutis de circuitos, pontos de conexao, linhas finas e pequenos brilhos digitais.
+- Paleta principal: azul-ciano, azul eletrico, branco e tons escuros. Usar amarelo apenas como destaque pequeno, se necessario.
+
+Conceito visual principal:
+- No centro, mostrar um cientista investigando um "dado" digital suspeito.
+- O cientista pode estar usando jaleco ou elementos discretos de laboratorio, mas deve parecer moderno, nao caricato.
+- Ele deve analisar um cubo/dado digital, arquivo, link ou pacote de informacao com uma lupa, tablet ou holograma.
+- O "dado" deve ter sinais visuais de seguranca cibernetica: cadeado, alerta, phishing, codigo, circuito, grafico, binario ou icone de link suspeito.
+- A cena deve comunicar: metodo cientifico aplicado para verificar informacoes antes de clicar.
+- Incluir elementos visuais que conversem com a identidade do Guia Cibernetico: escudo digital, circuitos, protecao, verificacao e educacao simples.
+
+Composicao:
+- Topo esquerdo com a marca:
+  GUIA CIBERNETICO
+  Seguranca digital em linguagem simples
+- A area central deve ter a ilustracao do cientista investigando o dado digital.
+- Abaixo da ilustracao, incluir um selo/pill discreto:
+  SO ISSO JA EVITA 90% DOS GOLPES
+- Titulo grande, forte e legivel:
+  Não caia no clique.
+  Investigue como um cientista.
+- A frase "Investigue como um cientista." deve estar em azul-ciano para dar destaque.
+- Abaixo do titulo, incluir uma caixa discreta com:
+  Arraste e descubra as 4 perguntas que o golpista nao quer que voce faca ->
+- Rodape:
+  @guiacibernetico
+  1/9
+  arraste ->
+
+Direcao de retencao:
+- O slide precisa gerar curiosidade e vontade de continuar o carrossel.
+- Priorizar clareza, contraste e impacto nos primeiros 2 segundos.
+- O texto deve ser legivel em celular.
+- Evitar excesso de texto pequeno.
+- Evitar visual generico de banco de imagem.
+- Evitar personagem infantil, cartoon exagerado ou tom humoristico.
+- Evitar poluir a cena com muitos icones.
+
+Texto exato a usar, sem trocar palavras:
+GUIA CIBERNETICO
+Seguranca digital em linguagem simples
+SO ISSO JA EVITA 90% DOS GOLPES
+Não caia no clique.
+Investigue como um cientista.
+Arraste e descubra as 4 perguntas que o golpista nao quer que voce faca ->
+08 de julho - Dia Nacional da Ciencia
+@guiacibernetico
+1/9
+arraste ->
+
+Observacao importante:
+- Se houver dificuldade em renderizar texto com perfeicao, priorize deixar areas limpas e bem compostas para que o texto seja aplicado depois em editor.
+- Nao usar acentos se o gerador tiver dificuldade com tipografia. A versao final pode ser ajustada manualmente.

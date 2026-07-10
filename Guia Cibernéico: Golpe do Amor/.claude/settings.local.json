@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import PIL; print\\(PIL.__version__\\)\")",
+      "Read(//usr/share/fonts/truetype/dejavu/**)",
+      "Bash(cp '/home/earcanjo7/Guia Cibernético/Guia Cibernetico: ECA 1990 - Dia da Criança e do Adolescente 13-07/gc_common.py' '/home/earcanjo7/Guia Cibernético/Guia Cibernéico: Golpe do Amor/gc_common.py')",
+      "Bash(cp '/home/earcanjo7/Guia Cibernético/Guia Cibernetico: ECA 1990 - Dia da Criança e do Adolescente 13-07/logo_rgba.png' '/home/earcanjo7/Guia Cibernético/Guia Cibernéico: Golpe do Amor/logo_rgba.png')",
+      "Bash(python3 gerar_carrossel.py)",
+      "Bash(python3 -c ' *)"
+    ]
+  }
+}

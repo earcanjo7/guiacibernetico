@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+.env
+.env.*
+.cache/
+
+# rascunhos e versões descartadas
+descontinuado/
+descarte/
+
+# configuração local de máquina/sessão (não é do projeto)
+.claude/settings.local.json

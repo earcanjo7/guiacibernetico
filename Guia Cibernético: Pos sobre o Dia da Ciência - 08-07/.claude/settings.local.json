@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//home/earcanjo7/Guia Cibernético/**)",
+      "Bash(python3 -c ' *)",
+      "Bash(pip show *)",
+      "Bash(python3 -c \"import torch; print\\(torch.__version__\\)\")",
+      "Bash(env)",
+      "Bash(google-chrome --headless --disable-gpu --no-sandbox --hide-scrollbars --window-size=1080,1350 --screenshot=/tmp/claude-1000/-home-earcanjo7-Guia-Cibern-tico-Carrossel-Dia-da-Ci-ncia-08-07/262e10e0-fe21-4f75-bdeb-31484ee9cab7/scratchpad/slide1-ver2-raw.png file:///tmp/claude-1000/-home-earcanjo7-Guia-Cibern-tico-Carrossel-Dia-da-Ci-ncia-08-07/262e10e0-fe21-4f75-bdeb-31484ee9cab7/scratchpad/slide1_ver2.html)"
+    ]
+  }
+}

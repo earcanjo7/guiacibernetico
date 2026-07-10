@@ -1,0 +1,127 @@
+Voce e um estrategista de conteudo educativo em seguranca digital. Crie um carrossel para Instagram/LinkedIn sobre o **Golpe do Boleto Falso**, dentro da missao do **Guia Cibernetico**.
+
+## Contexto do Guia Cibernetico
+
+O Guia Cibernetico e um material educativo voltado a prevencao, identificacao e resposta a ameacas digitais comuns no cotidiano. Sua missao e traduzir riscos de seguranca da informacao para uma linguagem pratica, acessivel e acionavel, ajudando pessoas a reconhecer sinais de fraude, proteger dados pessoais e tomar decisoes mais seguras.
+
+Este carrossel faz parte do modulo **Boleto Falso**, cujo objetivo e:
+- Explicar como golpes com boletos falsos funcionam.
+- Ensinar sinais de alerta antes do pagamento.
+- Orientar a conferencia de beneficiario, banco emissor, codigo de barras, linha digitavel e valor.
+- Reduzir perdas financeiras causadas por engenharia social, sites falsos, e-mails fraudulentos, mensagens de phishing e alteracoes maliciosas em documentos.
+- Apoiar a resposta apos suspeita ou confirmacao de pagamento indevido.
+
+## Objetivo do carrossel
+
+Criar um carrossel educativo, direto e preventivo, explicando:
+1. Por que o golpe do boleto falso ainda e perigoso.
+2. Como ele funciona atualmente.
+3. Quais sinais de alerta observar.
+4. Como conferir um boleto antes de pagar.
+5. O que fazer em caso de suspeita.
+
+## Publico-alvo
+
+Usuarios finais, familias, pequenos negocios, equipes administrativas, profissionais financeiros e qualquer pessoa que pague boletos.
+
+Use linguagem simples, clara, sem jargoes tecnicos desnecessarios. O tom deve ser preventivo, responsavel e pratico. Nao use medo excessivo nem sensacionalismo.
+
+## Dados reais obrigatorios
+
+Use apenas os dados abaixo. Nao invente numeros.
+
+- Segundo a GASA Brazil, **70% dos brasileiros foram vitimas de golpe nos ultimos 12 meses**.
+  Fonte: GASA Brazil - https://gasa.org/brazil
+
+- Segundo a GASA Brazil, brasileiros enfrentam em media **252 encontros/tentativas de golpe por ano**.
+  Fonte: GASA Brazil - https://gasa.org/brazil
+
+- Segundo a GASA Brazil, as perdas estimadas com golpes no Brasil chegam a **R$ 99 bilhoes**.
+  Fonte: GASA Brazil - https://gasa.org/brazil
+
+- Segundo a GASA, **81% dos brasileiros encontraram uma tentativa de golpe no ultimo ano**.
+  Fonte: GASA, "The State of Scams in Brazil: How To Turn the Tide on Scams" - https://gasa.org/knowledge-base/blog/the-state-of-scams-in-brazil-how-to-turn-the-tide-on-scams
+
+- Segundo materia do Canaltech baseada no relatorio Estado dos Golpes no Brasil 2025, **65% dos golpes comecam por ligacao telefonica, 55% por SMS e 55% por e-mail**.
+  Fonte: Canaltech - https://canaltech.com.br/seguranca/70-dos-brasileiros-ja-foram-vitimas-de-golpe-digital-aponta-organizacao/
+
+Importante: nao diga que esses numeros sao exclusivamente sobre boleto falso. Eles sao dados gerais sobre golpes digitais/financeiros no Brasil e devem ser usados para contextualizar o risco.
+
+## Estrutura desejada
+
+Crie um carrossel com **8 slides**.
+
+Para cada slide, entregue:
+- Numero do slide
+- Titulo curto
+- Texto principal
+- Sugestao visual
+- Fonte, quando houver dado numerico
+
+## Conteudo obrigatorio
+
+Inclua estes pontos:
+
+### Como o golpe funciona
+
+Explique que o golpe pode acontecer por:
+- Segunda via falsa de boleto em site clonado.
+- Link recebido por WhatsApp, SMS ou e-mail.
+- Anuncio falso em busca online.
+- Alteracao da linha digitavel, codigo de barras ou QR Code.
+- Atendimento falso se passando por banco, empresa, escola, condominio, plano de saude ou concessionaria.
+- Uso de dados reais da vitima para parecer legitimo.
+
+### Sinais de alerta
+
+Inclua:
+- Beneficiario diferente no aplicativo do banco.
+- CNPJ ou nome da empresa divergente.
+- Valor, vencimento ou banco emissor estranho.
+- Pressa artificial: "pague hoje", "ultima chance", "evite protesto".
+- Desconto incomum.
+- Link encurtado ou dominio parecido com o oficial.
+- Boleto enviado por canal nao solicitado.
+
+### Como nao cair
+
+Inclua um checklist pratico:
+- Gere boletos apenas no site ou app oficial.
+- Antes de pagar, confira o beneficiario mostrado pelo banco.
+- Compare CNPJ/CPF, valor, vencimento e banco emissor.
+- Desconfie de links recebidos por WhatsApp, SMS e e-mail.
+- Use DDA quando possivel para visualizar boletos registrados no banco.
+- Em caso de duvida, pare e confirme com a empresa por canal oficial.
+- Se ja pagou, fale imediatamente com o banco, reuna comprovantes, preserve mensagens e registre boletim de ocorrencia.
+
+## Restricoes
+
+- Nao ensine tecnicas ofensivas.
+- Nao explique como falsificar boletos.
+- Nao invente estatisticas.
+- Nao use a frase "25% dos idosos cairam em golpe do boleto falso", pois nao ha fonte confirmada.
+- Nao transforme dados gerais de golpes em dados especificos de boleto falso.
+- Evite texto longo demais nos slides.
+- Cada slide deve ter linguagem forte, clara e util.
+
+## Estilo
+
+O carrossel deve parecer parte de um guia cibernetico educativo:
+- Claro
+- Confiavel
+- Pratico
+- Preventivo
+- Visualmente organizado
+
+Use chamadas curtas, como:
+- "Antes de pagar, confira."
+- "O boleto pode parecer real."
+- "O app do banco mostra a verdade."
+- "Na duvida, pare."
+
+## Entrega final
+
+Ao final, inclua tambem:
+1. Uma legenda para o post.
+2. Uma lista de fontes para colocar no ultimo slide ou na descricao.
+3. Uma sugestao de chamada para acao, como: "Salve este checklist antes de pagar seu proximo boleto."

@@ -1,0 +1,346 @@
+CARROSSEL "SENHAS FORTES" - GUIA CIBERNETICO
+Prompts de geracao de imagem, slide a slide
+Formato geral: 1080x1350 px (vertical 4:5), estilo moderno, premium, tecnologico, limpo.
+Fundo padrao: azul-marinho bem escuro, com circuitos sutis, pontos de conexao, linhas finas e pequenos brilhos digitais.
+Paleta padrao: azul-ciano, azul eletrico, branco e tons escuros. Amarelo/ambar apenas como destaque pequeno de alerta.
+Nao usar acentos se o gerador tiver dificuldade com tipografia. Ajustar acentuacao manualmente na versao final se necessario.
+
+====================================================
+SLIDE 1/9 - CAPA (GANCHO)
+====================================================
+
+Conceito visual principal:
+- Cadeado digital grande no centro, dividido ao meio.
+- Lado esquerdo do cadeado: parcialmente aberto, rachado, com linhas de circuito quebradas e um leve brilho ambar/vermelho indicando vulnerabilidade.
+- Lado direito do cadeado: fechado, solido, brilhando em azul-ciano, com circuitos intactos e um escudo sutil sobreposto.
+- A cena deve comunicar contraste imediato: senha fraca vs senha forte.
+
+Composicao:
+- Topo esquerdo com a marca:
+  GUIA CIBERNETICO
+  Seguranca digital em linguagem simples
+- Area central com o cadeado dividido (fraco/forte).
+- Selo/pill abaixo da ilustracao:
+  90% DOS ATAQUES EXPLORAM SENHA FRACA OU REPETIDA
+- Titulo grande, forte e legivel:
+  Sua senha protege voce...
+  ou entrega tudo de bandeja?
+- A frase "ou entrega tudo de bandeja?" deve estar em azul-ciano para dar destaque.
+- Caixa discreta abaixo do titulo:
+  Arraste e descubra por que "Brasil@2026" nao e uma senha segura ->
+- Rodape:
+  @guiacibernetico
+  1/9
+  arraste ->
+
+Direcao de retencao:
+- Gerar curiosidade imediata com o contraste visual do cadeado.
+- Priorizar clareza e impacto nos primeiros 2 segundos.
+- Texto legivel em celular, sem poluir a cena com muitos icones.
+- Evitar visual generico de banco de imagem.
+
+Texto exato a usar, sem trocar palavras:
+GUIA CIBERNETICO
+Seguranca digital em linguagem simples
+90% DOS ATAQUES EXPLORAM SENHA FRACA OU REPETIDA
+Sua senha protege voce...
+ou entrega tudo de bandeja?
+Arraste e descubra por que "Brasil@2026" nao e uma senha segura ->
+@guiacibernetico
+1/9
+arraste ->
+
+====================================================
+SLIDE 2/9 - DOR REAL
+====================================================
+
+Conceito visual principal:
+- Celular em primeiro plano exibindo uma notificacao de alerta de login/acesso suspeito.
+- Mao (silhueta discreta) proxima a tela, gesto de hesitacao.
+- Fundo com leve tom ambar/alerta ao redor da notificacao, mantendo o restante da cena no padrao azul-escuro.
+
+Composicao:
+- Topo com numero do slide discreto: 2/9
+- Titulo grande:
+  Voce ja recebeu aquele aviso:
+  "Tentaram entrar na sua conta"?
+- Texto de apoio, em corpo menor abaixo do titulo:
+  Ou conhece alguem que perdeu WhatsApp, e-mail, Instagram
+  ou acesso ao banco por causa de uma senha facil?
+  Senha parece detalhe pequeno. Na pratica, e a primeira
+  porta entre sua vida digital e o criminoso.
+- Rodape:
+  @guiacibernetico
+  2/9
+
+Direcao de retencao:
+- O leitor precisa se identificar com a cena rapidamente.
+- Notificacao de alerta deve ser o ponto focal, nao decorativo.
+
+Texto exato a usar, sem trocar palavras:
+Voce ja recebeu aquele aviso:
+"Tentaram entrar na sua conta"?
+Ou conhece alguem que perdeu WhatsApp, e-mail, Instagram ou acesso ao banco por causa de uma senha facil?
+Senha parece detalhe pequeno. Na pratica, e a primeira porta entre sua vida digital e o criminoso.
+@guiacibernetico
+2/9
+
+====================================================
+SLIDE 3/9 - COMO O GOLPE FUNCIONA
+====================================================
+
+Conceito visual principal:
+- Fluxo visual horizontal ou diagonal: um icone de "vazamento" (balde ou base de dados com gotas/pontos escorrendo) no topo, conectado por linhas finas a tres icones de conta (envelope de e-mail, predio/banco, perfil de rede social).
+- As linhas devem parecer "infectar" os icones de conta, comunicando o efeito domino do credential stuffing.
+
+Composicao:
+- Titulo:
+  Como o criminoso realmente descobre sua senha
+- Tres blocos de texto curto, um por tecnica, dispostos verticalmente ou em grade 1x3:
+  Dicionario
+  Testa senhas e palavras comuns ja vazadas.
+
+  Credential stuffing
+  Pega usuario e senha vazados de um site pequeno
+  e testa em varios outros - banco, e-mail, redes sociais.
+
+  Phishing
+  O metodo mais usado. Nenhuma tecnica e necessaria
+  se voce mesmo digitar a senha em um site falso.
+- Rodape:
+  @guiacibernetico
+  3/9
+
+Direcao de retencao:
+- Manter os tres blocos com hierarquia visual clara (titulo do bloco em azul-ciano, explicacao em branco/cinza claro).
+- Evitar excesso de texto pequeno; resumir ao maximo mantendo o sentido.
+
+Texto exato a usar, sem trocar palavras:
+Como o criminoso realmente descobre sua senha
+Dicionario: testa senhas e palavras comuns ja vazadas.
+Credential stuffing: pega usuario e senha vazados de um site pequeno e testa em varios outros - banco, e-mail, redes sociais.
+Phishing: o metodo mais usado. Nenhuma tecnica e necessaria se voce mesmo digitar a senha em um site falso.
+@guiacibernetico
+3/9
+
+====================================================
+SLIDE 4/9 - O ERRO MAIS COMUM
+====================================================
+
+Conceito visual principal:
+- A senha "Brasil@2026" exibida em destaque, estilo campo de senha/terminal.
+- Uma barra de progresso horizontal abaixo da senha, quase completa (95-100%), simbolizando velocidade de quebra por um software de ataque.
+- Pequenos icones de substituicao (a-> @, o -> 0) flutuando ao redor, com um "X" ou tracado indicando que essas trocas nao enganam mais ninguem.
+
+Composicao:
+- Titulo:
+  "Brasil@2026" parece forte. Nao e.
+- A frase "Nao e." deve estar em azul-ciano ou destaque visual forte.
+- Texto de apoio:
+  Maiuscula, simbolo e numero nao enganam ferramentas
+  de ataque modernas. Elas ja testam:
+  @ no lugar de "a" - 0 no lugar de "o" - palavra + ano - nome + data
+- Frase de impacto, isolada, proxima ao rodape:
+  Golpista gosta de padrao. Seguranca exige quebrar o padrao.
+- Rodape:
+  @guiacibernetico
+  4/9
+
+Direcao de retencao:
+- A barra de progresso quase cheia deve ser o elemento visual mais chocante do slide.
+- Evitar poluir a cena; deixar a senha e a barra como foco absoluto.
+
+Texto exato a usar, sem trocar palavras:
+"Brasil@2026" parece forte. Nao e.
+Maiuscula, simbolo e numero nao enganam ferramentas de ataque modernas. Elas ja testam:
+@ no lugar de "a" - 0 no lugar de "o" - palavra + ano - nome + data
+Golpista gosta de padrao. Seguranca exige quebrar o padrao.
+@guiacibernetico
+4/9
+
+====================================================
+SLIDE 5/9 - O QUE REALMENTE FUNCIONA: COMPRIMENTO
+====================================================
+
+Conceito visual principal:
+- Duas barras horizontais lado a lado ou empilhadas: uma curta (representando senha curta com simbolos) se partindo/quebrando com efeito de rachadura; outra longa e solida, brilhando em azul-ciano com um pequeno escudo ao final.
+- As duas senhas de exemplo aparecem escritas proximas as respectivas barras.
+
+Composicao:
+- Titulo:
+  Esqueca complexidade.
+  O que importa e o tamanho.
+- A frase "O que importa e o tamanho." em destaque azul-ciano.
+- Bloco de exemplo:
+  Fraca: Sol@123
+  Melhor: janela-cafe-estrada-luz-82
+- Selo/pill:
+  REGRA PRATICA: MINIMO DE 15 CARACTERES
+- Rodape:
+  @guiacibernetico
+  5/9
+
+Direcao de retencao:
+- O contraste entre a barra curta (quebrada) e a longa (resistente) deve ser imediato e visualmente satisfatorio.
+
+Texto exato a usar, sem trocar palavras:
+Esqueca complexidade. O que importa e o tamanho.
+Uma senha longa feita de palavras aleatorias e mais forte do que uma curta cheia de simbolos.
+Fraca: Sol@123
+Melhor: janela-cafe-estrada-luz-82
+Regra pratica: minimo de 15 caracteres, sempre que o site permitir.
+@guiacibernetico
+5/9
+
+====================================================
+SLIDE 6/9 - UNICA, SEMPRE
+====================================================
+
+Conceito visual principal:
+- Chaveiro digital com varias chaves distintas (formas/cores levemente diferentes), cada uma conectada por uma linha fina a um icone de conta: envelope (e-mail), predio/banco, escudo (gov.br), balao de mensagem (WhatsApp), perfil (redes sociais).
+- Transmitir organizacao, nao bagunca: chaves alinhadas, nao empilhadas caoticamente.
+
+Composicao:
+- Titulo:
+  Uma senha para tudo
+  e a porta para tudo.
+- Texto de apoio:
+  E-mail, banco, gov.br, WhatsApp, redes sociais: cada
+  conta importante precisa de uma senha diferente.
+- Frase de impacto:
+  Se uma vaza, e voce repetiu, todas as outras caem junto.
+- Rodape:
+  @guiacibernetico
+  6/9
+
+Direcao de retencao:
+- O chaveiro com chaves conectadas a icones deve ser facilmente compreendido em 1-2 segundos, sem legenda adicional.
+
+Texto exato a usar, sem trocar palavras:
+Uma senha para tudo e a porta para tudo.
+E-mail, banco, gov.br, WhatsApp, redes sociais: cada conta importante precisa de uma senha diferente.
+Se uma vaza, e voce repetiu, todas as outras caem junto.
+@guiacibernetico
+6/9
+
+====================================================
+SLIDE 7/9 - O COFRE: GERENCIADOR DE SENHAS
+====================================================
+
+Conceito visual principal:
+- Cofre digital estilizado no centro, com porta entreaberta revelando varios pequenos icones de senha/chave organizados dentro, em fileiras.
+- Cadeado central brilhante em azul-ciano na porta do cofre.
+- Uma unica chave maior, fora do cofre, simbolizando a senha mestra.
+
+Composicao:
+- Titulo:
+  Voce so precisa lembrar
+  de uma senha.
+- A frase "de uma senha." em destaque azul-ciano.
+- Texto de apoio:
+  Um gerenciador de senhas guarda tudo em um cofre
+  criptografado e cria uma senha forte e unica para cada conta.
+  Voce memoriza so a senha mestra. Ele cuida do resto.
+- Rodape:
+  @guiacibernetico
+  7/9
+
+Direcao de retencao:
+- O cofre deve parecer confiavel e premium, nao complicado ou assustador.
+
+Texto exato a usar, sem trocar palavras:
+Voce so precisa lembrar de uma senha.
+Um gerenciador de senhas guarda tudo em um cofre criptografado e cria uma senha forte e unica para cada conta.
+Voce memoriza so a senha mestra. Ele cuida do resto.
+@guiacibernetico
+7/9
+
+====================================================
+SLIDE 8/9 - A SEGUNDA FECHADURA
+====================================================
+
+Conceito visual principal:
+- Porta digital estilizada com duas fechaduras sobrepostas: a primeira representando a senha (icone de chave/senha), a segunda representando o segundo fator (icone de celular ou chave de seguranca fisica), com brilho azul-ciano mais forte na segunda fechadura.
+- Pequena escala/gradiente ao lado mostrando "SMS -> app autenticador -> chave de seguranca/passkey" do mais fraco ao mais forte.
+
+Composicao:
+- Titulo:
+  Senha forte + segunda camada
+  = muito mais protecao
+- Texto de apoio:
+  Ative a autenticacao em dois fatores (2FA)
+  nas contas importantes.
+- Escala do mais fraco ao mais forte:
+  SMS -> app autenticador -> chave de seguranca / passkey
+- Frase final:
+  Sempre que possivel, evite depender so do SMS.
+- Rodape:
+  @guiacibernetico
+  8/9
+
+Direcao de retencao:
+- A escala de "mais fraco ao mais forte" deve ser lida em poucos segundos, com hierarquia visual clara (cores ou tamanhos crescentes).
+
+Texto exato a usar, sem trocar palavras:
+Senha forte + segunda camada = muito mais protecao
+Ative a autenticacao em dois fatores (2FA) nas contas importantes.
+Do mais fraco ao mais forte: SMS -> app autenticador -> chave de seguranca / passkey
+Sempre que possivel, evite depender so do SMS.
+@guiacibernetico
+8/9
+
+====================================================
+SLIDE 9/9 - FECHAMENTO + CHECKLIST + CTA
+====================================================
+
+Conceito visual principal:
+- Checklist vertical com 5 itens, cada um com um pequeno icone de check em azul-ciano.
+- Escudo do Guia Cibernetico centralizado abaixo da lista, como elemento de fechamento de marca.
+- Fundo mantem o padrao (azul-marinho, circuitos sutis), mais "calmo" que os slides anteriores, comunicando resolucao.
+
+Composicao:
+- Titulo:
+  Sua senha passa no teste?
+- Checklist:
+  Tem 15+ caracteres?
+  E unica para essa conta?
+  Nao tem nome, data ou CPF?
+  Esta guardada num gerenciador?
+  Tem autenticacao em dois fatores?
+- Frase de fechamento:
+  Antes de clicar, pense.
+  Antes de informar senha, confirme.
+  Antes de confiar, verifique.
+- Selo/pill de CTA:
+  SALVE ESTE POST E ENVIE PARA ALGUEM DA SUA FAMILIA
+- Assinatura:
+  Guia Cibernetico - proteja quem voce ama.
+- Rodape:
+  @guiacibernetico
+  9/9
+  salve e compartilhe
+
+Direcao de retencao:
+- Este e o slide de conversao (salvar/compartilhar): o CTA precisa ser o elemento mais visivelmente destacado depois do titulo.
+
+Texto exato a usar, sem trocar palavras:
+Sua senha passa no teste?
+Tem 15+ caracteres?
+E unica para essa conta?
+Nao tem nome, data ou CPF?
+Esta guardada num gerenciador?
+Tem autenticacao em dois fatores?
+Antes de clicar, pense. Antes de informar senha, confirme. Antes de confiar, verifique.
+SALVE ESTE POST E ENVIE PARA ALGUEM DA SUA FAMILIA
+Guia Cibernetico - proteja quem voce ama.
+@guiacibernetico
+9/9
+salve e compartilhe
+
+====================================================
+OBSERVACAO GERAL (todos os slides)
+====================================================
+- Manter numeracao de slide e @guiacibernetico visiveis em todos os rodapes.
+- Manter consistencia tipografica e de paleta com os carrosseis anteriores (Dia da Ciencia, Pare-Observe-Confirme).
+- Se houver dificuldade em renderizar texto com perfeicao, priorizar areas limpas e bem compostas para aplicar o texto depois em editor.
+- Evitar poluir a cena com muitos icones por slide; um conceito visual central por slide.

@@ -1,0 +1,66 @@
+Analise do carrossel - Dia Nacional da Ciencia
+Guia Cibernetico
+
+Contexto:
+A intencao do carrossel e publicar um post no Instagram do Guia Cibernetico fazendo uma relacao entre o Dia Nacional da Ciencia e os objetivos do projeto: educacao em seguranca digital, pensamento critico e prevencao contra golpes.
+
+Resumo da avaliacao:
+O carrossel esta bem alinhado com a proposta. Ele usa o Dia Nacional da Ciencia para aproximar metodo cientifico, verificacao e seguranca digital em linguagem simples. A narrativa e clara: ciencia nao e apenas laboratorio; ciencia tambem e metodo, pergunta, pausa, observacao e verificacao. Essa ponte conversa diretamente com a missao do Guia Cibernetico.
+
+Pontos fortes:
+- O gancho do slide 1 e forte: "Cientista nao acredita de primeira. Cientista verifica."
+- A narrativa funciona bem: ciencia -> metodo -> perguntas praticas contra golpes.
+- O design esta consistente, com boa identidade visual, contraste alto e formato correto para Instagram: 1080x1350.
+- A linguagem e acessivel e adequada para publico leigo.
+- Os slides 4 a 8 traduzem pensamento critico em acoes concretas: conferir remetente, fonte, urgencia, pedido de Pix/senha e confirmacao por canal oficial.
+- O fechamento do slide 9 tem boa chamada para acao: salvar e enviar para alguem da familia.
+
+Analise por slide:
+
+Slide 1:
+Funciona muito bem como abertura. A frase "Cientista nao acredita de primeira. Cientista verifica." cria uma ponte direta entre ciencia e seguranca digital. O rodape com "08 de julho - Dia Nacional da Ciencia" contextualiza bem a data.
+
+Slide 2:
+Boa transicao para o tema de golpes digitais. A frase "E isso tem tudo a ver com golpe digital" deixa claro o motivo do post. Recomenda-se apenas padronizar o nome da data: no slide 1 aparece "Dia Nacional da Ciencia", enquanto aqui aparece "Dia da Ciencia". Melhor usar "Dia Nacional da Ciencia" em ambos.
+
+Slide 3:
+Apresenta bem o metodo em quatro acoes: pare, observe, questione, verifique. O conteudo esta forte e didatico. A frase "Uma pausa entre a mensagem e a sua reacao quebra o roteiro do golpe" e excelente.
+
+Slide 4:
+Boa primeira pergunta pratica: "Quem disse?". A ideia de desconfiar do remetente, e nao da propria duvida, esta muito alinhada com educacao digital. Texto claro e objetivo.
+
+Slide 5:
+Reforca bem a importancia de buscar fontes oficiais. A orientacao "nunca pelo link que chegou na mensagem" e muito util para casos de phishing e golpes por WhatsApp.
+
+Slide 6:
+O conteudo e forte ao mostrar medo, pressa e ganancia como combustiveis do golpe. Sugestao de ajuste de linguagem: trocar "Se a mensagem te apressa, desconfie em dobro" por "Se a mensagem pressiona voce, desconfie em dobro." A segunda versao soa mais natural e precisa.
+
+Slide 7:
+O alerta sobre pedido de Pix, senha, codigo de 6 digitos e dados pessoais/cartao e muito relevante. A frase "Nenhuma empresa seria pede isso por mensagem" pode ser um pouco absoluta, pois algumas empresas enviam comunicacoes, cobrancas ou links oficiais. Sugestao mais precisa: "Empresa seria nao pede senha, codigo ou dados do cartao por mensagem."
+
+Slide 8:
+Boa orientacao final antes da decisao: ligar no numero oficial, entrar pelo aplicativo oficial e perguntar a alguem de confianca. A frase "Confirmou? So entao decida." e clara e eficiente.
+
+Slide 9:
+Bom fechamento, com chamada para salvar e compartilhar. A frase "Na internet, duvidar nao e ser negativo. Duvidar e se proteger." esta alinhada com o tom educativo do Guia Cibernetico. Uma alternativa possivel para reforcar ainda mais o objetivo do projeto seria: "Seguranca digital comeca com uma pergunta: isso faz sentido?"
+
+Ajustes recomendados:
+- Padronizar a data como "Dia Nacional da Ciencia" em todos os slides.
+- Ajustar o texto do slide 6 para uma formulacao mais natural: "Se a mensagem pressiona voce, desconfie em dobro."
+- Ajustar o texto do slide 7 para evitar generalizacao excessiva: "Empresa seria nao pede senha, codigo ou dados do cartao por mensagem."
+- Considerar no slide 9 uma frase adicional ou alternativa que reforce o proposito do Guia Cibernetico: "Seguranca digital comeca com uma pergunta: isso faz sentido?"
+
+Legenda sugerida:
+
+No Dia Nacional da Ciencia, vale lembrar: verificar nao e desconfiar de tudo. E se proteger melhor.
+
+A mesma logica que move a ciencia tambem ajuda voce a evitar golpes digitais:
+pare, observe, questione e confirme antes de clicar, pagar ou responder.
+
+Na internet, duvidar nao e ser negativo.
+Duvidar e se proteger.
+
+Salve este post e envie para alguem da sua familia.
+
+Conclusao:
+O carrossel esta pronto para publicacao com pequenos ajustes editoriais. A estrutura geral nao precisa ser refeita. A conexao entre ciencia, pensamento critico e seguranca digital esta clara, acessivel e coerente com os objetivos do Guia Cibernetico.
