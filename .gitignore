@@ -11,4 +11,4 @@ descontinuado/
 descarte/
 
 # configuração local de máquina/sessão (não é do projeto)
-.claude/settings.local.json
+**/.claude/settings.local.json
